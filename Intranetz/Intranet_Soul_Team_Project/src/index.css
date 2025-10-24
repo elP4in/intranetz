@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Soul Team Component Styles */
+  .soul-card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6 transition-all duration-200 hover:shadow-md;
+  }
+  
+  .soul-card-shadow {
+    @apply soul-card border-soul-shadow/20 bg-gradient-to-br from-soul-shadow/5 to-soul-shadow/10;
+  }
+  
+  .soul-card-light {
+    @apply soul-card border-soul-light/20 bg-gradient-to-br from-soul-light/5 to-soul-light/10;
+  }
+  
+  .soul-card-nature {
+    @apply soul-card border-soul-nature/20 bg-gradient-to-br from-soul-nature/5 to-soul-nature/10;
+  }
+  
+  .soul-card-fire {
+    @apply soul-card border-soul-fire/20 bg-gradient-to-br from-soul-fire/5 to-soul-fire/10;
+  }
+  
+  /* Button Styles */
+  .btn-primary {
+    @apply bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-900 px-4 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2;
+  }
+  
+  .btn-soul-shadow {
+    @apply bg-soul-shadow text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-soul-shadow/90 focus:outline-none focus:ring-2 focus:ring-soul-shadow/50 focus:ring-offset-2;
+  }
+  
+  .btn-soul-nature {
+    @apply bg-soul-nature text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-soul-nature/90 focus:outline-none focus:ring-2 focus:ring-soul-nature/50 focus:ring-offset-2;
+  }
+  
+  .btn-soul-fire {
+    @apply bg-soul-fire text-white px-4 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-soul-fire/90 focus:outline-none focus:ring-2 focus:ring-soul-fire/50 focus:ring-offset-2;
+  }
+  
+  /* Input Styles */
+  .input-primary {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-colors duration-200;
+  }
+  
+  /* Navigation Styles */
+  .nav-link {
+    @apply flex items-center px-3 py-2 text-sm font-medium rounded-lg transition-colors duration-200;
+  }
+  
+  .nav-link-active {
+    @apply nav-link bg-primary-100 text-primary-700;
+  }
+  
+  .nav-link-inactive {
+    @apply nav-link text-gray-600 hover:bg-gray-100 hover:text-gray-900;
+  }
+  
+  /* Dashboard Styles */
+  .dashboard-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+  }
+  
+  .widget {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+  
+  .widget-header {
+    @apply flex items-center justify-between mb-4;
+  }
+  
+  .widget-title {
+    @apply text-lg font-semibold text-gray-900;
+  }
+  
+  .widget-content {
+    @apply space-y-4;
+  }
+  
+  /* Soul Team Specific Styles */
+  .soul-architect {
+    @apply border-l-4 border-soul-shadow bg-soul-shadow/5;
+  }
+  
+  .soul-guardian {
+    @apply border-l-4 border-soul-light bg-soul-light/5;
+  }
+  
+  .soul-sage {
+    @apply border-l-4 border-soul-nature bg-soul-nature/5;
+  }
+  
+  .soul-strategist {
+    @apply border-l-4 border-soul-fire bg-soul-fire/5;
+  }
+  
+  /* Animation Classes */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+  
+  .animate-slide-down {
+    animation: slideDown 0.3s ease-out;
+  }
+  
+  /* Responsive Design */
+  .container-responsive {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Mobile Navigation */
+  .mobile-nav {
+    @apply fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-50 lg:hidden;
+  }
+  
+  .mobile-nav-item {
+    @apply flex flex-col items-center justify-center py-2 px-3 text-xs font-medium text-gray-600 hover:text-primary-600 transition-colors duration-200;
+  }
+  
+  .mobile-nav-item-active {
+    @apply mobile-nav-item text-primary-600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+
+
